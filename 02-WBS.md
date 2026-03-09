@@ -49,45 +49,34 @@
 | `data/processed/faq.json` | 승구리 → 공통 | 1주차 정제 후 양쪽에서 사용 |
 
 ---
-## 협업 워크플로우
-
-<!-- 작업 시작 전 이 순서만 지키면 충돌 없음. 귀찮아도 pull 먼저. -->
-
-**작업 시작 전**
-```bash
-git pull origin main
 ```
+작업 시작 전
+ 1. git pull origin main
+ 2. api-spec.md 핸드오프 로그 — 나한테 온 확인사항 [x] 체크
+ 3. api-spec.md 변경이력 — 마지막으로 본 버전 이후 스펙 변경 확인
+ 4. requirements.txt 바뀌었으면 pip install -r requirements.txt 재실행
 
-그 다음 `docs/api-spec.md` 열어서:
-- 하단 **핸드오프 로그** — 나한테 온 확인사항 있으면 `[x]` 체크
-- **변경이력** — 마지막으로 본 버전 이후 스펙 바뀐 거 없는지 확인
-- `requirements.txt` 바뀌었으면 `pip install -r requirements.txt` 한 번 더
+작업 완료 후
+ 1. api-spec.md 핸드오프 로그에 아래 양식으로 추가
+ 2. 스펙 변경 있으면 변경이력에 버전 추가 (v7, v8, ...)
+ 3. push 후 상대방에게 "핸드오프 로그 확인해" 한마디
 
----
+핸드오프 로그 양식
+ ### YYYY-MM-DD | 작성자 → 상대방 | 작업 제목
+ **커밋**: `해시`
+ #### 변경 요약
+ - 파일명 — 변경 내용
+ #### 확인사항
+ - [ ] 상대방이 알아야 할 사항
 
-**작업 완료 후**
+커밋 접두사
+ feat / fix / docs / chore / prompt
+ * prompt: 는 코드 커밋과 절대 혼용 금지
 
-`docs/api-spec.md` 하단 핸드오프 로그에 이 양식으로 추가:
-
-~~~markdown
-### YYYY-MM-DD | 작성자 → 상대방 | 작업 제목
-
-**커밋**: `해시`
-
-#### 변경 요약
-- 파일명 — 변경 내용
-
-#### 확인사항
-- [ ] 상대방이 알아야 할 사항
-~~~
-
-스펙이 바뀐 게 있으면 변경이력에 버전도 올려주고 (v7, v8...), push 후에 상대방한테 "핸드오프 로그 확인해" 한마디.
-
-커밋 접두사: `feat` / `fix` / `docs` / `chore` — 프롬프트 변경은 `prompt:`로 따로 (`prompts/*.txt` 건드렸으면 코드랑 같은 커밋에 넣지 말 것)
-
----
-
-> **건드리면 안 되는 것들** — `.env`, `data/` 폴더는 커밋 금지. 공통 파일(`embedder.py`, `config.py`, `main.py`) 수정했으면 핸드오프 로그에 꼭 남길 것.
+주의
+ * .env, data/ 폴더 커밋 금지
+ * 공통 파일(embedder.py, config.py, main.py) 수정 시 핸드오프 로그 필수
+```
 
 ---
 
