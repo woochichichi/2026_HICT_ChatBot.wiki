@@ -90,12 +90,12 @@
 |---|------|------|----------|--------|------|
 | 1.1 | 과제정의서 작성 및 제출 | 공통 | — | 과제정의서 v1 | ✅ |
 | 1.2 | 설계 단계 정의 (API 스펙, 데이터 스키마, 아키텍처) | 우치 | — | `docs/api-spec.md` v5 | ✅ |
-| 1.3 | 관련 실습 자료 수강 (RAG, 임베딩, LLM 기초) | 공통 | — | 수강 완료 (2h) | 🔄 |
-| 1.4 | 개발 환경 세팅 (Git, Python, Node.js, .env) | 공통 | — | 로컬 환경 구동 확인 | 🔄 |
-| 1.5 | LLM 서비스 추상화 + FastAPI 골격 | 우치 | 1.4 | `main.py`, `services/` 인터페이스 | ⬚ |
-| 1.6 | ChromaDB 셋업 + 임베딩 서비스 | 우치 | 1.5 | `services/embedder.py` | ⬚ |
-| 1.7 | FAQ 데이터 정제 (JSON 스키마 확정) | 승구리 | 1.2, 1.4 | `data/processed/faq.json` | ⬚ |
-| 1.8 | PDF 파싱 테스트 (LlamaParse/Docling) | 승구리 | 1.4 | 파싱 결과 샘플 | ⬚ |
+| 1.3 | 관련 실습 자료 수강 (RAG, 임베딩, LLM 기초) | 공통 | — | 수강 완료 (2h) | ✅ |
+| 1.4 | 개발 환경 세팅 (Git, Python, Node.js, .env) | 공통 | — | 로컬 환경 구동 확인 | ✅ |
+| 1.5 | LLM 서비스 추상화 + FastAPI 골격 | 우치 | 1.4 | `main.py`, `services/` 인터페이스 | ✅ |
+| 1.6 | ChromaDB 셋업 + 임베딩 서비스 | 우치 | 1.5 | `services/embedder.py` | ✅ |
+| 1.7 | FAQ 데이터 정제 (JSON 스키마 확정) | 승구리 | 1.2, 1.4 | `data/processed/faq.json` | ✅ |
+| 1.8 | PDF 파싱 테스트 (LlamaParse/Docling) | 승구리 | 1.4 | 파싱 결과 샘플 | ✅ |
 | 1.9 | 인제스트 스크립트 (FAQ → ChromaDB) | 승구리 | 1.6, 1.7 | `scripts/ingest_faq.py` | ⬚ |
 | **M1** | **CLI에서 질문 → 답변 + 출처 동작 확인** | | **1.6, 1.9** | | |
 
