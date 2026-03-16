@@ -96,7 +96,7 @@
 | 1.6 | ChromaDB 셋업 + 임베딩 서비스 | 우치 | 1.5 | `services/embedder.py` | ✅ |
 | 1.7 | FAQ 데이터 정제 (JSON 스키마 확정) | 승구리 | 1.2, 1.4 | `data/processed/faq.json` | ✅ |
 | 1.8 | PDF 파싱 테스트 (LlamaParse/Docling) | 승구리 | 1.4 | 파싱 결과 샘플 | ✅ |
-| 1.9 | 인제스트 스크립트 (FAQ → ChromaDB) | 승구리 | 1.6, 1.7 | `scripts/ingest_faq.py` | ⬚ |
+| 1.9 | 인제스트 스크립트 (FAQ → ChromaDB) | 승구리 | 1.6, 1.7 | `scripts/ingest_faq.py` | ✅ |
 | **M1** | **CLI에서 질문 → 답변 + 출처 동작 확인** | | **1.6, 1.9** | | |
 
 > 💡 우치(1.5→1.6)와 승구리(1.7→1.8)는 **병렬**. 1.9(인제스트)에서 합류 → M1 검증.
