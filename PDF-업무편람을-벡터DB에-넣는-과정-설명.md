@@ -1,3 +1,5 @@
+> ⚠️ **이 페이지는 초기 PDF 계획 기준입니다.** 현재는 위키(Confluence) HTML 수집 + 로컬 bge-m3 임베딩 + Hybrid 검색으로 발전했습니다 → [현재 시스템 구조](현재-시스템-구조) 참조.
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><blockquote><p>“PDF 업무편람을 AI가 잘 검색하고 답변할 수 있게, 잘게 정리해서 벡터DB에 넣는 과정”</p></blockquote><p>단계를 순서대로 풀면:</p><hr><h1>1. 원본 PDF 준비</h1><pre><code class="language-text">data/raw/manual.pdf
